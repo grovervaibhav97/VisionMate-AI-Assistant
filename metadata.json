@@ -1,0 +1,6 @@
+{
+  "name": "VisionMate – AI Accessibility Assistant",
+  "description": "Voice-first AI visual assistance application for visually impaired users featuring real-time camera awareness, spatial object detection, bilingual English and Hindi voice commands, OCR text reading, and Gemini Live conversation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
